@@ -1,14 +1,14 @@
 {
-  "display_name": "OCaml 4.14.4, alcotest 1.5.0",
+  "display_name": "OCaml 4.14.5, alcotest 1.5.0",
   "language": [
     "OCaml",
-    "4.14.4"
+    "4.14.5"
   ],
   "test_framework": [
     "alcotest",
     "1.5.0"
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/ocaml_alcotest:90b3d3f@sha256:d6773920d61513e40b731e4fbffef5078ebddfdc1a2c3dcbe7a67c7fd917693d",
+  "image_name": "ghcr.io/cyber-dojo-languages/ocaml_alcotest:96215e9@sha256:e40ebf9d0094255c646ad18fd1f0dac9b82938d0f29364d50bc72a0d94f96fdc",
   "visible_filenames": [
     "test/test_hiker.ml",
     "src/hiker.ml",
